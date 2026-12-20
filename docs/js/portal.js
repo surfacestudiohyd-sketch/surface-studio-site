@@ -1,7 +1,7 @@
 /* Team and architect login page.
    After the app is published, paste its web app link between the quotes below
    (it starts with https://script.google.com/macros/s/ and ends with /exec). */
-var APP_URL = '';
+var APP_URL = 'https://script.google.com/macros/s/AKfycbzoBCKFa-vHikloL0MtE198FQbl7Qxxm6L1pVCteMbdBLdNtkZSXgOxGo68b7EFHEu0/exec';
 
 (function () {
   var ok = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(APP_URL);
