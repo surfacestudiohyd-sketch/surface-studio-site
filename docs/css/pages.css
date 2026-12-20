@@ -36,3 +36,5 @@ footer p{font-size:14px;color:#A9A9B3;margin:6px 0}
 .ss-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;border:1px solid #3A3A44;font-weight:600;font-size:14px;color:#F4F4F6;text-decoration:none}
 .ss-bar a.main{border:0;background:linear-gradient(90deg,#C2410C,#A532C2);color:#fff}body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}.bar .btn{padding:0 18px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.portal a[data-pending]{opacity:.55;cursor:not-allowed}
+.portal span{display:block;font-weight:400;font-size:14px;color:#A9A9B3;margin-top:4px}
