@@ -32,7 +32,7 @@ Read this first. It describes the business, the live site, how the code is built
   - area sq ft = L × W × qty × sides / 92,903.04
   - edges rft = 2 × (L + W) × qty / 304.8 (only when the Edges box is ticked)
   - amount = area × rate_sqft + edges × rate_rft; ×1.5 for panels ticked **Design** (grooves, profiles, CNC)
-  - GST 18% on top. Rates come from `build/rates.json`, copied from Zoho Books items named like `PU Paint - Sirca - Matte - sft` / `- rft`.
+  - GST 18% on top. Rates come from `build/rates.json`, copied from Zoho Books items named like `PU Paint - Sirca - Matte - sft` / `- rft`. Since 28 Dec 2026 the owner sets the website's sq ft rates in this file, so ask the owner before copying sq ft rates from Zoho again.
 - **The visitor sees only the total (incl. GST).** For the breakdown they enter name and mobile, and WhatsApp opens with the quote code (`SSQ-yymmdd-XXXXXX`).
 - **Quote log:** when `quote_log_endpoint` is set in `build/rates.json`, each quote (event `calculated`, once per code) and each breakdown request (event `whatsapp`, with name and mobile) is sent with `sendBeacon` to a Google Apps Script web app (`tools/quote-log/Code.gs`). It writes to the sheet "Surface Studio – Website Quotes" (ID `1SgvSuF3G2-oyFKuCGFxNm9b6x0ScbOZfe__ADn3pxOk`), tabs **Quotes** and **Panels**.
 - **Drawing reader:** when `ai_endpoint` is set, drawings are POSTed to a Cloudflare Worker (`tools/drawing-reader/worker.js`). It calls the Anthropic Messages API with a forced `record_panels` tool and returns panels as JSON. The API key is a Worker secret.
@@ -47,7 +47,7 @@ Read this first. It describes the business, the live site, how the code is built
 - Test with headless Chrome (Playwright). Serve `.mjs` as `text/javascript` or the PDF reader won't load.
 
 ## Open items (as of 17 Nov 2026)
-1. **Public rates:** the site shows Zoho list rates (Axalta matte ₹300 sq ft + ₹80 rft). QT-000050 was quoted at ₹255 + ₹50. The owner has not said which to publish.
+1. **Public rates:** the site shows the rates in `build/rates.json` (Axalta matte ₹430 sq ft + ₹80 rft since 28 Dec 2026). QT-000050 was quoted at ₹255 + ₹50. The owner has not said which to publish.
 2. **Email:** the site shows sales@surfacestudio.in but the domain is surfacestudio.co.in. The correct address is not confirmed.
 3. **Search Console:** the URL-prefix property `https://surfacestudio.co.in/` is added under surfacestudiohyd@gmail.com. Verification file `docs/googlef08e83d939db81b9.html` (PR #4) must be merged, then press Verify and submit `sitemap.xml`.
 4. **Google Business Profile:** find which account owns the listing, or claim it. Then add the website, services, categories and real photos. Do not create a duplicate listing.

@@ -15,34 +15,34 @@
 - Clients: interior designers, modular kitchen factories, carpenters, homeowners
 
 ## Services
-- PU Paint: solid-colour 2K polyurethane, matte or glossy, any RAL / NCS shade or matched sample (from ₹300/sq ft)
-- PU Polish: clear or tinted PU on veneer and solid wood, matte or glossy, natural or coloured (from ₹210/sq ft)
-- Metallic and pearl PU paint (Axalta) (from ₹400/sq ft)
+- PU Paint: solid-colour 2K polyurethane, matte or glossy, any RAL / NCS shade or matched sample (from ₹430/sq ft)
+- PU Polish: clear or tinted PU on veneer and solid wood, matte or glossy, natural or coloured (from ₹340/sq ft)
+- Metallic and pearl PU paint (Axalta) (from ₹530/sq ft)
 - Modular panel finishing from factory cutlists (BSL = both sides, OSL = one side), barcode-tracked, delivered in batches
 - Furniture and door refinishing in PU polish or paint
 - Instant quote: upload an .xlsx or .csv cutlist at https://surfacestudio.co.in/#instant-quote for an estimate and quote code
 
 ## Rate card (per finished face, before 18% GST; edges charged per running ft, measured around the full perimeter of each panel, in addition to the area; panels with design work such as grooves, profiles or fluting are charged at 1.5x)
-- PU Paint Axalta Glossy: ₹320 per sq ft, ₹90 per running ft
-- PU Paint Axalta Matte: ₹300 per sq ft, ₹80 per running ft
-- PU Paint Axalta Metallic: ₹400 per sq ft, ₹160 per running ft
-- PU Paint Axalta Pearl: ₹500 per sq ft, ₹170 per running ft
-- PU Paint ICA Glossy: ₹340 per sq ft, ₹110 per running ft
-- PU Paint ICA Matte: ₹320 per sq ft, ₹100 per running ft
-- PU Paint Sirca Glossy: ₹340 per sq ft, ₹110 per running ft
-- PU Paint Sirca Matte: ₹320 per sq ft, ₹100 per running ft
-- PU Polish Axalta Glossy Coloured: ₹235 per sq ft, ₹95 per running ft
-- PU Polish Axalta Glossy Natural: ₹230 per sq ft, ₹90 per running ft
-- PU Polish Axalta Matte Coloured: ₹215 per sq ft, ₹85 per running ft
-- PU Polish Axalta Matte Natural: ₹210 per sq ft, ₹80 per running ft
-- PU Polish ICA Glossy Coloured: ₹245 per sq ft, ₹95 per running ft
-- PU Polish ICA Glossy Natural: ₹240 per sq ft, ₹90 per running ft
-- PU Polish ICA Matte Coloured: ₹225 per sq ft, ₹85 per running ft
-- PU Polish ICA Matte Natural: ₹220 per sq ft, ₹80 per running ft
-- PU Polish Sirca Glossy Coloured: ₹245 per sq ft, ₹95 per running ft
-- PU Polish Sirca Glossy Natural: ₹240 per sq ft, ₹90 per running ft
-- PU Polish Sirca Matte Coloured: ₹225 per sq ft, ₹85 per running ft
-- PU Polish Sirca Matte Natural: ₹220 per sq ft, ₹80 per running ft
+- PU Paint Axalta Glossy: ₹450 per sq ft, ₹90 per running ft
+- PU Paint Axalta Matte: ₹430 per sq ft, ₹80 per running ft
+- PU Paint Axalta Metallic: ₹530 per sq ft, ₹160 per running ft
+- PU Paint Axalta Pearl: ₹630 per sq ft, ₹170 per running ft
+- PU Paint ICA Glossy: ₹470 per sq ft, ₹110 per running ft
+- PU Paint ICA Matte: ₹450 per sq ft, ₹100 per running ft
+- PU Paint Sirca Glossy: ₹470 per sq ft, ₹110 per running ft
+- PU Paint Sirca Matte: ₹450 per sq ft, ₹100 per running ft
+- PU Polish Axalta Glossy Coloured: ₹365 per sq ft, ₹95 per running ft
+- PU Polish Axalta Glossy Natural: ₹360 per sq ft, ₹90 per running ft
+- PU Polish Axalta Matte Coloured: ₹345 per sq ft, ₹85 per running ft
+- PU Polish Axalta Matte Natural: ₹340 per sq ft, ₹80 per running ft
+- PU Polish ICA Glossy Coloured: ₹375 per sq ft, ₹95 per running ft
+- PU Polish ICA Glossy Natural: ₹370 per sq ft, ₹90 per running ft
+- PU Polish ICA Matte Coloured: ₹355 per sq ft, ₹85 per running ft
+- PU Polish ICA Matte Natural: ₹350 per sq ft, ₹80 per running ft
+- PU Polish Sirca Glossy Coloured: ₹375 per sq ft, ₹95 per running ft
+- PU Polish Sirca Glossy Natural: ₹370 per sq ft, ₹90 per running ft
+- PU Polish Sirca Matte Coloured: ₹355 per sq ft, ₹85 per running ft
+- PU Polish Sirca Matte Natural: ₹350 per sq ft, ₹80 per running ft
 
 ## PU facts
 - PU (polyurethane) is a two-component coating sprayed in thin layers that cures into a tough, smooth matt or gloss film
